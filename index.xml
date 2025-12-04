@@ -7,30 +7,81 @@ alt="7ce80d16c991318976350aee04466ba4"
 class="gallery-image"
 data-flex-grow="100"
 data-flex-basis="240px"
-&gt;&lt;/p&gt;</description></item><item><title>Archives</title><link>https://sukiii11.github.io/archives/</link><pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate><guid>https://sukiii11.github.io/archives/</guid><description/></item><item><title>Links</title><link>https://sukiii11.github.io/links/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sukiii11.github.io/links/</guid><description>&lt;p&gt;To use this feature, add &lt;code&gt;links&lt;/code&gt; section to frontmatter.&lt;/p&gt;
-&lt;p&gt;This page&amp;rsquo;s frontmatter:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
-&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
-&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
-&lt;/span&gt;&lt;span class="lnt"&gt;2
-&lt;/span&gt;&lt;span class="lnt"&gt;3
-&lt;/span&gt;&lt;span class="lnt"&gt;4
-&lt;/span&gt;&lt;span class="lnt"&gt;5
-&lt;/span&gt;&lt;span class="lnt"&gt;6
-&lt;/span&gt;&lt;span class="lnt"&gt;7
-&lt;/span&gt;&lt;span class="lnt"&gt;8
-&lt;/span&gt;&lt;span class="lnt"&gt;9
-&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
-&lt;td class="lntd"&gt;
-&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-yaml" data-lang="yaml"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nt"&gt;links&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;- &lt;span class="nt"&gt;title&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="l"&gt;GitHub&lt;/span&gt;&lt;span class="w"&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;description&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="l"&gt;GitHub is the world&amp;#39;s largest software development platform.&lt;/span&gt;&lt;span class="w"&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;website&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="l"&gt;https://github.com&lt;/span&gt;&lt;span class="w"&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;image&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="l"&gt;https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png&lt;/span&gt;&lt;span class="w"&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;- &lt;span class="nt"&gt;title&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="l"&gt;TypeScript&lt;/span&gt;&lt;span class="w"&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;description&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="l"&gt;TypeScript is a typed superset of JavaScript that compiles to plain JavaScript.&lt;/span&gt;&lt;span class="w"&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;website&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="l"&gt;https://www.typescriptlang.org&lt;/span&gt;&lt;span class="w"&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;image&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="l"&gt;ts-logo-128.jpg&lt;/span&gt;&lt;span class="w"&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&gt;&lt;/p&gt;</description></item><item><title>Archives</title><link>https://sukiii11.github.io/archives/</link><pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate><guid>https://sukiii11.github.io/archives/</guid><description/></item><item><title>About me</title><link>https://sukiii11.github.io/about-me/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sukiii11.github.io/about-me/</guid><description>&lt;div align="center"&gt;
+&lt;img src="https://sukiii11.github.io/avatar.jpg" alt="我的头像" style="width: 120px; height: 120px; border-radius: 50%; margin-bottom: 1.5rem;"&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;code&gt;image&lt;/code&gt; field accepts both local and external images.&lt;/p&gt;</description></item><item><title>Search</title><link>https://sukiii11.github.io/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sukiii11.github.io/search/</guid><description/></item><item><title>关于</title><link>https://sukiii11.github.io/%E5%85%B3%E4%BA%8E/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sukiii11.github.io/%E5%85%B3%E4%BA%8E/</guid><description>&lt;p&gt;This is a test page for i18n support.&lt;/p&gt;</description></item></channel></rss>
+&lt;div align="center"&gt;
+&lt;h2 style="margin-bottom: 0.5rem;"&gt;Here is - sukiii ✨&lt;/h2&gt;
+&lt;p style="color: #666; margin-top: 0;"&gt;一个在数字世界里探索、创造与记录的旅人&lt;/p&gt;
+&lt;/div&gt;
+&lt;hr&gt;
+&lt;h3 id="-此刻所在"&gt;🧭 此刻所在
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;📍 坐标&lt;/strong&gt;：江西 南昌&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;💼 职业&lt;/strong&gt;：学生&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;🎯 状态&lt;/strong&gt;：无名小卒积极向上中！！&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="-正在探索"&gt;🛠️ &lt;strong&gt;正在探索&amp;hellip;&lt;/strong&gt;
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;ctf：&lt;/strong&gt; Reverse&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="-博客志趣"&gt;🌱 博客志趣
+&lt;/h3&gt;&lt;p&gt;这个博客诞生于 &lt;strong&gt;2025年&lt;/strong&gt; ，是我思考和学习的延伸。在这里，我主要记录：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;📖 技术实践&lt;/strong&gt;：遇到的有趣问题与解决方案&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;💡 学习笔记&lt;/strong&gt;：学习新技术、新概念的总结与思考&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;🎨 生活发现&lt;/strong&gt;：分享一些日常、音乐与生活灵感&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="-音乐分享"&gt;🎧 音乐分享
+&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;最近听：&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a class="link" href="https://music.163.com/song?id=1379918404&amp;amp;uct2=U2FsdGVkX19UNy2pP0FC/K27F9TMQ28XWXtDtQsyi&amp;#43;k=" target="_blank" rel="noopener"
+&gt;time machine (feat. aren park)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a class="link" href="https://music.163.com/song?id=22786083&amp;amp;uct2=U2FsdGVkX1/6zDPUqwbmS9NcewsIcTu1CF&amp;#43;5gexb0S8=" target="_blank" rel="noopener"
+&gt;First Love&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a class="link" href="https://music.163.com/song?id=2004563430&amp;amp;uct2=U2FsdGVkX18JVby8uLRWDL7RyHAxxirmxRzpQUxOrU0=" target="_blank" rel="noopener"
+&gt;Snooze&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a class="link" href="https://music.163.com/song?id=85571&amp;amp;uct2=U2FsdGVkX1/vLJ&amp;#43;eUNzOfbqIJG69M9vqPTMXgr3gx&amp;#43;w=" target="_blank" rel="noopener"
+&gt;我们俩&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a class="link" href="https://music.163.com/song?id=306855&amp;amp;uct2=U2FsdGVkX19n6UbagAVaf/qg82/&amp;#43;/E1tc9gXRbGlxxA=" target="_blank" rel="noopener"
+&gt;蘇州河 (慕容雪 - Mandarin Version)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a class="link" href="https://music.163.com/song?id=1907751320&amp;amp;uct2=U2FsdGVkX18WcVzwJ3aC89g6JfjDwqvN8fTG/1AwA84=" target="_blank" rel="noopener"
+&gt;シリウスの心臓&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="-找到我"&gt;📫 找到我
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;🌐 博客&lt;/strong&gt;：&lt;a class="link" href="https://sukiii11.github.io" target="_blank" rel="noopener"
+&gt;https://sukiii11.github.io&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;💌 邮箱&lt;/strong&gt;：2217018433@qq.com&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;💬 社交&lt;/strong&gt;：QQ : 2217018433&lt;/p&gt;
+&lt;p&gt;​ WeChat：starlightsparkle&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;「Hoping that one day they&amp;rsquo;ll lead me to you」&lt;/strong&gt;&lt;br&gt;
+感谢你的停留，期待与你交流。&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Links</title><link>https://sukiii11.github.io/links/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sukiii11.github.io/links/</guid><description>&lt;div align="center"&gt;
+&lt;h2&gt;🌟 友链长廊&lt;/h2&gt;
+&lt;p&gt;这里汇集了我欣赏的创作者与同行者。每一个链接都是一扇通往新世界的窗。&lt;/p&gt;
+&lt;/div&gt;
+&lt;hr&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;“独行速，众行远”&lt;/strong&gt;&lt;br&gt;
+感谢每一位链接背后的创造者，是你们让这个小小的网络角落更加丰富。&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Search</title><link>https://sukiii11.github.io/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sukiii11.github.io/search/</guid><description/></item></channel></rss>

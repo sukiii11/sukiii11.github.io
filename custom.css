@@ -1,0 +1,58 @@
+/* 透明背景美化方案 - 增强版 */
+/* 1. 为整个页面设置背景图 */
+body {
+    background-image: url('/background.jpg') !important;
+    background-size: cover !important;
+    background-attachment: fixed !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    /* 调试：如果看到红色边框，说明body样式已加载 */
+    border: 2px solid red !important;
+}
+
+/* 2. 核心覆盖层：尝试匹配所有可能的内容容器 */
+body > div, /* 直接选择body下的第一层div */
+.main-wrapper,
+.container,
+[class*="container"],
+[class*="wrapper"],
+#main-wrapper,
+#content {
+    background-color: rgba(255, 255, 255, 0.92) !important; /* 高透明度白色遮罩 */
+    min-height: 100vh !important;
+    /* 调试：如果看到绿色边框，说明内容遮罩样式已加载 */
+    border: 2px solid green !important;
+}
+
+/* 3. 美化所有内容区块：匹配主题中可能的各种卡片和文章容器 */
+article,
+.article,
+.card,
+.article-content,
+.post-content,
+.sidebar .sticky,
+.widget,
+[class*="card"],
+[class*="article"] {
+    background-color: rgba(255, 255, 255, 0.88) !important;
+    border-radius: 12px !important;
+    padding: 2rem !important;
+    margin: 1rem 0 !important;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
+    /* 调试：如果看到蓝色边框，说明卡片样式已加载 */
+    border-left: 4px solid blue !important;
+}
+
+/* 4. 确保文字在任何情况下都清晰 */
+h1, h2, h3, h4, h5, h6,
+.article-title,
+.article-content h1,
+.article-content h2,
+.article-content h3 {
+    color: #1a1a1a !important; /* 接近纯黑，高对比度 */
+}
+p, li, .article-content {
+    color: #333 !important;
+    line-height: 1.7 !important;
+}
